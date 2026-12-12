@@ -194,10 +194,10 @@ Our implementation is based on [GigaTok](https://github.com/SilentView/GigaTok) 
 ## Citation
 
 ```
-@article{fu2026improving,
+@inproceedings{fu2026improving,
   title={Improving Flexible Image Tokenizers for Autoregressive Image Generation},
   author={Fu, Zixuan and Guo, Lanqing and Wang, Chong and Song, Binbin and Liu, Ding and Wen, Bihan},
-  journal={arXiv preprint arXiv:2601.01535},
+  booktitle={Advances in Neural Information Processing Systems},
   year={2026}
 }
 ```
